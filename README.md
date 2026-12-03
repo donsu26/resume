@@ -1,11 +1,13 @@
 # resume
 
-Don Sumayan's resume, in three styles. Each page has a switcher to jump between them.
+Don Sumayan's resume site.
 
-- `index.html`: classic one-page CV (main page)
-- `starfield.html`: interactive starfield resume
-- `manga.html`: manga-style resume
-- `style-switch.css` / `style-switch.js`: glitch transition when switching styles, plus the glitch on/off button in the bottom dock beside dark/light
-- `files/`: profile photo used by the classic CV
+- `index.html`: interactive starfield resume (the main page)
+- `classic.html`: classic one-page CV, used as the print source for the main page's print button; not linked anywhere
+- `manga.html`: manga-style resume, hidden (not linked, noindex)
+- `starfield.html`: redirect to `index.html`, so old links keep working
+- `style-switch.css` / `style-switch.js`: shared dock styles (download, print, dark/light) and the old style-switch transitions
+- `files/Don_Sumayan_Resume.pdf`: downloadable one-page resume
+- `files/`: profile photo and icons
 
 Static files only, no build step.

@@ -233,3 +233,15 @@ html.ss-calm::view-transition-new(root){ animation:ss-fade-in .25s ease both; tr
 html.ss-calm .styleswitch .win svg, html.ss-calm .styleswitch .win::after{ animation:none !important; }
 html.ss-calm .styleswitch .win::before, html.ss-calm .styleswitch .win::after{ opacity:0 !important; }
 html.ss-calm.ss-leaving body, html.ss-calm.ss-entering body{ animation:none !important; }
+
+/* pages without the glitch toggle: close the gap it left in the dock */
+html:not(:has(.fxfix)) .printfix{ right:68px !important; }
+html:not(:has(.fxfix)) .dlfix{ right:120px !important; }
+@media (max-width:640px){
+  html:not(:has(.fxfix)) .printfix{ right:58px !important; }
+  html:not(:has(.fxfix)) .dlfix{ right:108px !important; }
+}
+@media (max-width:400px){
+  html:not(:has(.fxfix)) .printfix{ right:52px !important; }
+  html:not(:has(.fxfix)) .dlfix{ right:96px !important; }
+}
